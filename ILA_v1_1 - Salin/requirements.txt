@@ -1,0 +1,6 @@
+# Versi dependensi langsung yang diuji (Python 3.12).
+streamlit==1.69.0
+pandas==2.2.3
+python-dotenv==1.2.2
+requests==2.34.2
+google-genai==2.34.0

@@ -1,0 +1,553 @@
+[
+  {
+    "id": "M01",
+    "title": "Konsep dasar statistika dan jenis data",
+    "reference": "Bab 1, hlm. 1–9",
+    "objectives": [
+      "Membedakan statistika deskriptif dan inferensial",
+      "Mengenali populasi, sampel, tipe data dan skala pengukuran"
+    ],
+    "connection": "Dalam evaluasi pelatihan guru, nilai tes dan tanggapan peserta merupakan informasi yang berbeda jenisnya. Jenis data menentukan cara meringkas dan menganalisis.",
+    "sections": [
+      {
+        "title": "Statistika dan statistik",
+        "concept": "Statistika mencakup metode mengumpulkan, mengolah, meringkas, menganalisis, serta menafsirkan data. Statistik adalah ringkasan numerik. Deskriptif merangkum observasi; inferensial memakai sampel untuk menarik kesimpulan tentang populasi dengan ketidakpastian.",
+        "example": "Rerata nilai 25 peserta adalah statistik deskriptif. Mengestimasi rerata seluruh guru dari sampel representatif adalah inferensi.",
+        "keywords": [
+          "deskriptif",
+          "inferensial",
+          "statistik"
+        ]
+      },
+      {
+        "title": "Populasi dan sampel",
+        "concept": "Populasi adalah seluruh unit sasaran; sampel adalah sebagian unit yang diamati. Pemilihan sampel perlu mempertimbangkan keterwakilan, bukan sekadar kemudahan akses. Parameter menggambarkan populasi dan statistik menggambarkan sampel.",
+        "example": "Sasaran 1.000 guru, 80 dipilih secara acak: 1.000 ialah populasi, 80 ialah sampel.",
+        "keywords": [
+          "populasi",
+          "sampel",
+          "parameter"
+        ]
+      },
+      {
+        "title": "Jenis dan skala data",
+        "concept": "Data kualitatif mengelompokkan kategori; kuantitatif berupa jumlah (diskrit) atau ukuran (kontinu). Nominal tanpa urutan, ordinal berurutan tanpa jaminan jarak sama, interval memiliki jarak sama tetapi nol tidak absolut, rasio memiliki nol bermakna.",
+        "example": "Jenis sekolah: nominal; tingkat kepuasan: ordinal; suhu Celsius: interval; durasi belajar: rasio.",
+        "keywords": [
+          "nominal",
+          "ordinal",
+          "interval",
+          "rasio",
+          "diskrit",
+          "kontinu"
+        ]
+      },
+      {
+        "title": "Pengumpulan dan pengolahan",
+        "concept": "Susun definisi variabel, instrumen, dan prosedur sebelum pengumpulan. Periksa nilai hilang, duplikasi, satuan dan kesalahan input sebelum merangkum. Notasi sigma Σ berarti penjumlahan.",
+        "example": "Σ dari nilai 3, 5, 8 adalah 16. Sel kosong tidak otomatis diberi nilai nol.",
+        "keywords": [
+          "sigma",
+          "pengumpulan",
+          "pengolahan",
+          "data hilang"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Klasifikasikan jenis sekolah, ranking, suhu Celsius, dan waktu pengerjaan; jelaskan alasan tiap skala.",
+      "Menengah": "Rancang survei sederhana atas 40 guru; tentukan populasi, sampel, tiga variabel dan skala.",
+      "Lanjut": "Evaluasi risiko bias jika semua responden berasal dari satu sekolah. Usulkan perbaikan pengambilan sampel."
+    },
+    "reflection": "Mengapa hasil sampel sukarela tidak selalu dapat digeneralisasikan?",
+    "lab": "types",
+    "worked_example": {
+      "case": "Survei evaluasi pelatihan terhadap 40 guru dipilih dari 400 guru sasaran. Variabel: status sekolah, tingkat kepuasan, skor tes, durasi latihan.",
+      "steps": [
+        "Tentukan unit analisis: guru. Populasi adalah 400 guru; sampel adalah 40 guru.",
+        "Status sekolah nominal, tingkat kepuasan ordinal, durasi rasio. Skor tes adalah numerik; interpretasi skala bergantung definisi instrumen.",
+        "Rangkum sampel secara deskriptif, lalu pertimbangkan keterwakilan sebelum inferensi."
+      ]
+    },
+    "misconception": "Kode angka pada kategori (misalnya negeri=1, swasta=2) tidak membuat kategori menjadi data interval.",
+    "guidance": {
+      "Dasar": "Gunakan ciri urutan, jarak, dan nol untuk memilih skala.",
+      "Menengah": "Jelaskan alasan klasifikasi, bukan hanya nama skala.",
+      "Lanjut": "Pertimbangkan validitas pengukuran dan keterwakilan sebelum membuat generalisasi."
+    }
+  },
+  {
+    "id": "M02",
+    "title": "Penyajian data dan distribusi frekuensi",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30",
+    "objectives": [
+      "Menyusun frekuensi absolut, relatif, kumulatif",
+      "Memilih grafik sesuai jenis data dan menafsirkan pola"
+    ],
+    "connection": "Rekap hasil kuis kelas lebih mudah dibaca dalam tabel atau grafik daripada daftar nilai panjang.",
+    "sections": [
+      {
+        "title": "Tabel frekuensi",
+        "concept": "Frekuensi absolut f menghitung banyak observasi per kategori. Frekuensi relatif f/n dan persentase 100f/n; frekuensi kumulatif menjumlahkan frekuensi sampai nilai/kelas berurutan.",
+        "example": "Data 1, 1, 2, 3: f = 2, 1, 1; relatif 50%, 25%, 25%.",
+        "keywords": [
+          "frekuensi",
+          "kumulatif",
+          "relatif"
+        ]
+      },
+      {
+        "title": "Data berkelompok",
+        "concept": "Untuk banyak nilai, gunakan kelas yang tidak tumpang tindih dan mencakup seluruh data. Titik tengah kelas adalah rata-rata batas bawah dan atas. Frekuensi data berkelompok kehilangan rincian nilai asli.",
+        "example": "Kelas 60–69 dan 70–79 memiliki titik tengah 64,5 dan 74,5; nilai 69 masuk kelas pertama.",
+        "keywords": [
+          "kelas",
+          "interval",
+          "titik tengah"
+        ]
+      },
+      {
+        "title": "Memilih grafik",
+        "concept": "Diagram batang membandingkan kategori; histogram menggambarkan distribusi kuantitatif melalui interval; garis cocok untuk urutan waktu; diagram lingkaran memperlihatkan bagian dari total. Jangan memotong sumbu atau menggunakan luas yang menyesatkan.",
+        "example": "Jumlah peserta tiap sekolah gunakan batang; nilai tes gunakan histogram; tren bulanan gunakan garis.",
+        "keywords": [
+          "grafik",
+          "histogram",
+          "batang",
+          "garis",
+          "lingkaran"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Buat tabel frekuensi dari 1, 1, 2, 3, 3, 3.",
+      "Menengah": "Kelompokkan 61, 65, 72, 77, 81, 89 dalam kelas puluhan; hitung persentase dan kumulatif.",
+      "Lanjut": "Jelaskan bagaimana pilihan lebar kelas mengubah kesan distribusi dan mengapa data mentah perlu disimpan."
+    },
+    "reflection": "Kapan grafik batang lebih tepat daripada histogram?",
+    "lab": "frequency",
+    "worked_example": {
+      "case": "Data jumlah aktivitas: 0,1,1,2,2,2,3,3,4,4.",
+      "steps": [
+        "Hitung kemunculan kategori 0–4: 1,2,3,2,2.",
+        "Bagi setiap frekuensi dengan 10; persentase: 10%,20%,30%,20%,20%.",
+        "Kumulatif 1,3,6,8,10. Grafik batang memperlihatkan kategori 2 paling sering."
+      ]
+    },
+    "misconception": "Frekuensi kumulatif hanya bermakna bila kategori atau kelas memiliki urutan.",
+    "guidance": {
+      "Dasar": "Tandai satu garis untuk setiap observasi sebelum menjumlahkan.",
+      "Menengah": "Periksa bahwa total frekuensi = n dan total persentase ≈ 100%.",
+      "Lanjut": "Uji beberapa lebar kelas dan jelaskan rincian data yang hilang."
+    }
+  },
+  {
+    "id": "M03",
+    "title": "Ukuran pemusatan data",
+    "reference": "Bab 3, hlm. 31–41",
+    "objectives": [
+      "Menghitung mean, median, modus data tunggal dan mean tertimbang",
+      "Memilih ukuran pusat yang tepat dengan mempertimbangkan pencilan"
+    ],
+    "connection": "Nilai rata-rata kelas tidak selalu mewakili pengalaman peserta jika satu skor memiliki nilai sangat ekstrem.",
+    "sections": [
+      {
+        "title": "Mean",
+        "concept": "Mean aritmetika = Σx/n. Untuk tabel frekuensi, mean = Σ(fx)/Σf. Bila x merupakan titik tengah kelas, hasilnya estimasi.",
+        "example": "Data 4, 6, 8 memiliki mean 6. Nilai 70 untuk 2 peserta dan 80 untuk 3 peserta: mean 76.",
+        "keywords": [
+          "mean",
+          "rata-rata",
+          "tertimbang"
+        ]
+      },
+      {
+        "title": "Median",
+        "concept": "Urutkan data. Jika n ganjil, ambil nilai tengah; jika genap, rata-ratakan dua nilai tengah. Median lebih tahan terhadap nilai ekstrem dibanding mean.",
+        "example": "Data 3, 5, 10, 20: median = (5+10)/2 = 7,5.",
+        "keywords": [
+          "median",
+          "nilai tengah"
+        ]
+      },
+      {
+        "title": "Modus",
+        "concept": "Modus merupakan nilai atau kategori dengan frekuensi terbesar. Lebih dari satu modus mungkin muncul; jika semua nilai berbeda, konvensi modul ini menyatakan tidak ada modus.",
+        "example": "Data 1, 2, 2, 4, 4 memiliki modus 2 dan 4.",
+        "keywords": [
+          "modus",
+          "frekuensi"
+        ]
+      },
+      {
+        "title": "Memilih ukuran pusat",
+        "concept": "Mean memakai setiap nilai; median menggunakan posisi; modus menggambarkan kategori paling sering muncul. Pilih ukuran sesuai skala data, bentuk distribusi dan tujuan.",
+        "example": "Durasi 10, 12, 14, 100 memiliki median 13 dan mean 34. Median memberi gambaran durasi tipikal yang tidak didominasi pencilan.",
+        "keywords": [
+          "pencilan",
+          "representatif",
+          "pusat"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Hitung mean, median, modus dari 2, 4, 4, 6, 9.",
+      "Menengah": "Bandingkan mean dan median saat nilai 9 diganti 90.",
+      "Lanjut": "Buat dua kumpulan data dengan mean sama dan median berbeda. Jelaskan konsekuensinya."
+    },
+    "reflection": "Mengapa mean dan median dapat berbeda jauh?",
+    "lab": "center",
+    "worked_example": {
+      "case": "Data hasil kuis: 50,60,60,70,100.",
+      "steps": [
+        "Jumlah = 340; mean = 340/5 = 68.",
+        "Data sudah terurut; median adalah nilai ketiga = 60; modus 60.",
+        "Jika ingin menggambarkan nilai tipikal dengan pencilan, jelaskan mengapa median lebih tahan terhadap nilai ekstrem."
+      ]
+    },
+    "misconception": "Median data genap tidak selalu merupakan nilai yang terdapat dalam data.",
+    "guidance": {
+      "Dasar": "Urutkan data dahulu; pisahkan langkah pencarian pusat.",
+      "Menengah": "Bandingkan perubahan mean dan median saat satu nilai diganti.",
+      "Lanjut": "Pertimbangkan skala, bentuk distribusi, serta kebutuhan pelaporan."
+    }
+  },
+  {
+    "id": "M04",
+    "title": "Ukuran letak: kuartil, desil, persentil",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA",
+    "objectives": [
+      "Menentukan letak relatif menggunakan kuartil dan persentil",
+      "Menghitung IQR serta membedakannya dengan simpangan kuartil"
+    ],
+    "connection": "Skor seorang peserta dapat dibandingkan dengan posisi dalam distribusi, tidak hanya dengan rata-rata.",
+    "sections": [
+      {
+        "title": "Kuartil",
+        "concept": "Q1, Q2, Q3 adalah batas letak sekitar 25%, 50%, 75% pada data terurut. Q2 adalah median. Metode hitung kuantil dapat berbeda antaraplikasi.",
+        "example": "Pada data 1, 2, 3, 4, 5, 6, 7, gunakan interpolasi posisi p(n+1): Q1=2, Q2=4, Q3=6.",
+        "keywords": [
+          "kuartil",
+          "q1",
+          "q2",
+          "q3"
+        ]
+      },
+      {
+        "title": "Desil dan persentil",
+        "concept": "Sebagai pengayaan, Dk adalah kuantil p=k/10 dan Pk adalah kuantil p=k/100. Pada ILA, posisi h=p(n+1), interpolasi antarposisi jika pecahan; posisi di luar rentang dibatasi ke nilai minimum/maksimum. Ini konvensi modul, bukan satu-satunya metode.",
+        "example": "Data 10,20,30,40,50,60,70,80,90: P20 pada posisi 2, bernilai 20; D7 pada posisi 7, bernilai 70.",
+        "keywords": [
+          "desil",
+          "persentil",
+          "interpolasi"
+        ]
+      },
+      {
+        "title": "Jarak antarkuartil",
+        "concept": "IQR = Q3 − Q1. Simpangan kuartil atau semi-IQR = (Q3 − Q1)/2. Buku menggunakan istilah rentang antarkuartil dengan faktor 1/2; ILA membedakan keduanya secara eksplisit.",
+        "example": "Q1=12 dan Q3=24 memberikan IQR=12 dan simpangan kuartil=6.",
+        "keywords": [
+          "iqr",
+          "simpangan kuartil",
+          "rentang"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Urutkan 7 nilai dan tentukan Q2.",
+      "Menengah": "Hitung Q1 dan Q3 pada 10,20,30,40,50,60,70.",
+      "Lanjut": "Bandingkan IQR dan simpangan kuartil; jelaskan mengapa hasil perangkat lunak dapat berbeda."
+    },
+    "reflection": "Apakah P75 berarti skor 75 dari 100?",
+    "lab": "quantile",
+    "worked_example": {
+      "case": "Data 5,10,15,20,25,30,35; metode posisi p(n+1).",
+      "steps": [
+        "n=7, posisi Q1=0,25×8=2, jadi Q1=10.",
+        "Posisi Q2=4, nilainya 20; posisi Q3=6, nilainya 30.",
+        "IQR=30−10=20; semi-IQR=10. P50=Q2."
+      ]
+    },
+    "misconception": "Persentil merupakan posisi relatif, bukan persentase skor maksimal.",
+    "guidance": {
+      "Dasar": "Gunakan urutan dari kecil ke besar dan nomor posisi mulai 1.",
+      "Menengah": "Hitung posisi lalu interpolasikan bila perlu.",
+      "Lanjut": "Nyatakan metode kuantil ketika membandingkan hasil dua aplikasi."
+    }
+  },
+  {
+    "id": "M05",
+    "title": "Ukuran penyebaran data",
+    "reference": "Bab 4, hlm. 43–57",
+    "objectives": [
+      "Menghitung jangkauan, varians sampel dan simpangan baku",
+      "Membandingkan penyebaran dua kelompok dengan satuan yang sesuai"
+    ],
+    "connection": "Dua kelas dapat memiliki rerata sama, tetapi konsistensi hasil belajar berbeda.",
+    "sections": [
+      {
+        "title": "Jangkauan",
+        "concept": "Jangkauan = maksimum − minimum. Ukuran ini mudah dihitung, tetapi hanya memakai dua nilai sehingga sensitif terhadap pencilan.",
+        "example": "Data 5, 8, 15 mempunyai jangkauan 10.",
+        "keywords": [
+          "jangkauan",
+          "range"
+        ]
+      },
+      {
+        "title": "Varians",
+        "concept": "Varians populasi σ² = Σ(x−μ)²/N; varians sampel s² = Σ(x−x̄)²/(n−1), untuk n>1. Penyebut harus sesuai konteks. Satuan varians adalah kuadrat satuan asli.",
+        "example": "Sampel 2, 4, 6: mean 4; jumlah kuadrat deviasi 8; s²=4.",
+        "keywords": [
+          "varians",
+          "variance",
+          "deviasi"
+        ]
+      },
+      {
+        "title": "Simpangan baku",
+        "concept": "Simpangan baku merupakan akar varians dan kembali ke satuan asli. Nilai nol berarti semua observasi sama; nilai semakin besar menandakan penyebaran makin luas, dengan memperhatikan skala.",
+        "example": "Jika s²=9, maka s=3. Dua kelompok dengan mean 70 dan s=2 serta s=10 memiliki pusat sama tetapi penyebaran berbeda.",
+        "keywords": [
+          "simpangan baku",
+          "standar deviasi",
+          "standard deviation"
+        ]
+      },
+      {
+        "title": "Data berkelompok",
+        "concept": "Pada data berkelompok, titik tengah kelas dan frekuensi digunakan untuk memperkirakan rata-rata dan varians. Hasil merupakan pendekatan karena nilai di dalam kelas tidak diketahui.",
+        "example": "Jika kelas memiliki titik tengah 5 dan 15, frekuensi 2 dan 2, estimasi mean=10.",
+        "keywords": [
+          "kelompok",
+          "titik tengah"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Hitung jangkauan 2, 3, 8, 10.",
+      "Menengah": "Hitung varians sampel dan simpangan baku untuk 3, 5, 7.",
+      "Lanjut": "Bandingkan 4,5,6 dengan 1,5,9; mean sama tetapi varians berbeda."
+    },
+    "reflection": "Mengapa penyebut n−1 digunakan pada varians sampel?",
+    "lab": "spread",
+    "worked_example": {
+      "case": "Sampel tiga skor: 6,8,10.",
+      "steps": [
+        "Mean=8; deviasi −2,0,2.",
+        "Kuadrat deviasi 4,0,4; jumlah=8; varians sampel=8/(3−1)=4.",
+        "SD=√4=2; jangkauan=10−6=4."
+      ]
+    },
+    "misconception": "Jangan membagi dengan n pada rumus varians sampel yang diminta menggunakan n−1.",
+    "guidance": {
+      "Dasar": "Hitung pusat sebelum menghitung deviasi.",
+      "Menengah": "Bandingkan satuan varians dan SD.",
+      "Lanjut": "Periksa sensitivitas ukuran terhadap nilai ekstrem dan skala pengukuran."
+    }
+  },
+  {
+    "id": "M06",
+    "title": "Bentuk distribusi dan distribusi normal",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109",
+    "objectives": [
+      "Mengenali distribusi simetris, miring kanan atau kiri",
+      "Menghitung z-score dan menafsirkan distribusi normal sebagai model"
+    ],
+    "connection": "Distribusi skor kelas dapat berbentuk berbeda karena kesulitan tes, batas skor, maupun variasi kemampuan.",
+    "sections": [
+      {
+        "title": "Bentuk distribusi",
+        "concept": "Simetris berarti sisi kiri dan kanan relatif seimbang. Skewness positif berarti ekor lebih panjang ke kanan; negatif ke kiri. Simetri tidak selalu berarti normal. Kurtosis berkaitan dengan bobot ekor distribusi; bukan sekadar tinggi puncak.",
+        "example": "Sebagian besar durasi 5–10 menit, sedikit durasi 60 menit: ekor kanan panjang.",
+        "keywords": [
+          "simetri",
+          "skewness",
+          "miring",
+          "kurtosis"
+        ]
+      },
+      {
+        "title": "Distribusi normal",
+        "concept": "Normal adalah model kontinu simetris berbentuk lonceng, dengan parameter mean μ dan simpangan baku σ>0; luas total 1. Sekitar 68%, 95%, 99,7% berada dalam 1, 2, 3 simpangan baku dari mean, hanya bila model normal sesuai.",
+        "example": "Untuk μ=70, σ=5, sekitar 95% nilai teoritis berada dalam 60–80.",
+        "keywords": [
+          "normal",
+          "kurva",
+          "68",
+          "95"
+        ]
+      },
+      {
+        "title": "Skor baku",
+        "concept": "z=(x−μ)/σ. Skor baku menyatakan posisi relatif dalam satuan simpangan baku. z positif di atas mean; negatif di bawah mean. Probabilitas normal dapat ditentukan dari luas kurva standar.",
+        "example": "x=80, μ=70, σ=5: z=2. Ini tidak berarti skor 2 persen.",
+        "keywords": [
+          "z-score",
+          "z score",
+          "skor baku",
+          "z"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Tentukan tanda z jika skor lebih rendah dari mean.",
+      "Menengah": "Hitung z dari x=85, μ=75, σ=5; interpretasikan.",
+      "Lanjut": "Jelaskan mengapa histogram simetris tidak cukup membuktikan distribusi normal."
+    },
+    "reflection": "Mengapa normalitas tidak boleh disimpulkan hanya dari rerata?",
+    "lab": "normal",
+    "worked_example": {
+      "case": "Skor x=84, mean 72, SD 6.",
+      "steps": [
+        "Selisih dari mean = 84−72 = 12.",
+        "z=12/6=2, yaitu dua SD di atas mean.",
+        "Jika distribusi normal sesuai, sekitar 95% observasi teoritis berada pada μ±2σ = 60–84."
+      ]
+    },
+    "misconception": "z-score bukan probabilitas, dan aturan 95% merupakan pendekatan untuk model normal.",
+    "guidance": {
+      "Dasar": "Tentukan posisi di atas atau di bawah mean.",
+      "Menengah": "Hitung jarak baku dan tafsirkan tanda.",
+      "Lanjut": "Periksa kelayakan model sebelum memakai luas kurva normal."
+    }
+  },
+  {
+    "id": "M07",
+    "title": "Konsep dasar probabilitas",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106",
+    "objectives": [
+      "Menghitung peluang kejadian sederhana dan komplemen",
+      "Membedakan permutasi dan kombinasi serta kondisi independensi"
+    ],
+    "connection": "Peluang membantu memodelkan ketidakpastian, misalnya peluang memilih jawaban benar dengan menebak.",
+    "sections": [
+      {
+        "title": "Peluang",
+        "concept": "Untuk hasil yang sama mungkin, P(A)=jumlah hasil dalam A / jumlah seluruh hasil. Peluang bernilai 0 sampai 1. Frekuensi relatif empiris adalah perkiraan berdasarkan pengamatan.",
+        "example": "Dadu adil: P(genap)=3/6=0,5.",
+        "keywords": [
+          "peluang",
+          "probabilitas",
+          "ruang sampel"
+        ]
+      },
+      {
+        "title": "Komplemen dan kejadian",
+        "concept": "P(Aᶜ)=1−P(A). Untuk kejadian saling lepas P(A∪B)=P(A)+P(B). Untuk independen P(A∩B)=P(A)P(B); berbeda dari saling lepas.",
+        "example": "Dua lemparan koin adil independen: P(keduanya gambar)=1/4.",
+        "keywords": [
+          "komplemen",
+          "independen",
+          "saling lepas"
+        ]
+      },
+      {
+        "title": "Aturan pencacahan",
+        "concept": "Permutasi memperhatikan urutan: n!/(n−r)!. Kombinasi tidak memperhatikan urutan: n!/[r!(n−r)!]. Pilih rumus berdasarkan peran urutan.",
+        "example": "Dari 4 calon, memilih ketua dan wakil memberi 12 susunan; memilih dua anggota tanpa jabatan memberi 6 tim.",
+        "keywords": [
+          "permutasi",
+          "kombinasi",
+          "faktorial"
+        ]
+      },
+      {
+        "title": "Percobaan binomial",
+        "concept": "Model binomial sesuai jika jumlah percobaan tetap, dua hasil, independen dan peluang sukses tetap. P(X=k)=C(n,k)pᵏ(1−p)ⁿ⁻ᵏ.",
+        "example": "Tiga tebakan independen, peluang benar 1/2: peluang tepat dua benar = 3/8.",
+        "keywords": [
+          "binomial",
+          "bernoulli"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Hitung peluang mata dadu lebih dari 4.",
+      "Menengah": "Bandingkan jumlah cara memilih dua anggota dengan dua jabatan dari 5 orang.",
+      "Lanjut": "Periksa apakah sampling tanpa pengembalian dari kelompok kecil memenuhi independensi."
+    },
+    "reflection": "Apa beda peluang teoritis dan frekuensi relatif dari eksperimen?",
+    "lab": "probability",
+    "worked_example": {
+      "case": "Dari lima peserta dipilih dua orang.",
+      "steps": [
+        "Jika hanya memilih anggota tanpa jabatan: C(5,2)=5×4/2=10.",
+        "Jika memilih ketua dan wakil: P(5,2)=5×4=20.",
+        "Perbedaan berasal dari urutan; pilihan A,B dan B,A dihitung dua kali untuk jabatan."
+      ]
+    },
+    "misconception": "Kejadian saling lepas berbeda dari independen.",
+    "guidance": {
+      "Dasar": "Daftar hasil yang sama mungkin.",
+      "Menengah": "Putuskan apakah urutan penting sebelum memilih rumus.",
+      "Lanjut": "Periksa independensi serta peluang tetap pada model binomial."
+    }
+  },
+  {
+    "id": "M08",
+    "title": "Interpretasi data dan pemecahan masalah",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5",
+    "objectives": [
+      "Menafsirkan tabel, pusat, penyebaran, dan hubungan dua variabel",
+      "Menyusun kesimpulan berbasis data tanpa klaim kausal yang tidak beralasan"
+    ],
+    "connection": "Sebagai pengelola data pelatihan, Anda perlu bukan hanya menghitung angka, tetapi menyampaikan makna dan keterbatasannya.",
+    "sections": [
+      {
+        "title": "Hubungan dua variabel",
+        "concept": "Diagram pencar menunjukkan arah dan pola hubungan. Korelasi Pearson menggambarkan intensitas hubungan linear (−1 hingga 1). Nilai mendekati nol tidak membuktikan tidak ada hubungan non-linear.",
+        "example": "Jam latihan dan skor memiliki r=0,7: hubungan linear positif; belum membuktikan latihan menyebabkan skor naik.",
+        "keywords": [
+          "korelasi",
+          "pearson",
+          "scatter",
+          "pencar"
+        ]
+      },
+      {
+        "title": "Regresi sederhana",
+        "concept": "Model ŷ=a+bx merangkum prediksi Y dari X. b menyatakan perubahan prediksi Y per satu unit X. Residual = y−ŷ. Hindari ekstrapolasi di luar rentang data tanpa dasar.",
+        "example": "ŷ=50+3x: untuk x=4, prediksi 62; bila aktual 65, residual 3.",
+        "keywords": [
+          "regresi",
+          "residual",
+          "prediksi"
+        ]
+      },
+      {
+        "title": "Interpretasi dan keterbatasan",
+        "concept": "Gabungkan tujuan, jenis data, ukuran pusat, penyebaran, grafik, konteks sampel dan keterbatasan. Perbedaan rerata atau korelasi saja tidak membuktikan efektivitas. Untuk inferensi diperlukan desain dan metode yang sesuai.",
+        "example": "Rerata sebelum 65, sesudah 75: selisih 10 poin; belum dapat menyimpulkan penyebab tanpa mempertimbangkan desain dan faktor lain.",
+        "keywords": [
+          "interpretasi",
+          "kausal",
+          "kesimpulan",
+          "efektivitas"
+        ]
+      }
+    ],
+    "activities": {
+      "Dasar": "Jelaskan arti korelasi positif dengan contoh dua variabel.",
+      "Menengah": "Hitung prediksi dan residual untuk ŷ=40+5x, x=6, y=73.",
+      "Lanjut": "Susun laporan singkat dari dua kelompok dengan mean berbeda dan SD berbeda; tuliskan batas kesimpulan."
+    },
+    "reflection": "Apa bukti tambahan yang diperlukan sebelum mengatakan suatu metode efektif?",
+    "lab": "interpretation",
+    "worked_example": {
+      "case": "Model prediksi skor ŷ=48+4x, x adalah jumlah latihan.",
+      "steps": [
+        "Untuk x=5, prediksi = 48+4×5=68.",
+        "Jika skor aktual 72, residual = 72−68=4.",
+        "Kenaikan prediksi empat poin per latihan belum membuktikan penyebab; pertimbangkan desain, sampel, dan faktor lain."
+      ]
+    },
+    "misconception": "Korelasi kuat dan hasil regresi tidak otomatis membuktikan hubungan kausal.",
+    "guidance": {
+      "Dasar": "Pahami makna arah hubungan; jangan menyatakan sebab.",
+      "Menengah": "Substitusikan x dan hitung residual.",
+      "Lanjut": "Tulis kesimpulan, batasan, dan bukti tambahan yang diperlukan."
+    }
+  }
+]

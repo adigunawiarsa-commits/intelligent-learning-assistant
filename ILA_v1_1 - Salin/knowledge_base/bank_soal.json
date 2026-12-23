@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "M01-D01",
+    "module": "M01",
+    "kind": "diagnostik",
+    "topic": "Deskriptif/inferensial",
+    "question": "Menghitung persentase kelulusan dari seluruh peserta kelas yang diamati termasuk ...",
+    "options": [
+      "Eksperimen",
+      "Inferensial",
+      "Sampling acak",
+      "Deskriptif"
+    ],
+    "answer": "Deskriptif",
+    "feedback": "Aktivitas ini hanya meringkas data yang diamati.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-D02",
+    "module": "M01",
+    "kind": "diagnostik",
+    "topic": "Sampel",
+    "question": "Dari 300 guru sasaran, 30 dipilih untuk survei. Ukuran sampel adalah ...",
+    "options": [
+      "330",
+      "270",
+      "30",
+      "300"
+    ],
+    "answer": "30",
+    "feedback": "Sampel adalah 30 unit yang diamati.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-D03",
+    "module": "M01",
+    "kind": "diagnostik",
+    "topic": "Skala data",
+    "question": "Skala pengukuran Jenis sekolah (negeri/swasta) adalah ...",
+    "options": [
+      "Ordinal",
+      "Rasio",
+      "Interval",
+      "Nominal"
+    ],
+    "answer": "Nominal",
+    "feedback": "Jenis sekolah (negeri/swasta) memakai skala nominal. Perhatikan makna urutan, jarak, dan nol.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-D04",
+    "module": "M01",
+    "kind": "diagnostik",
+    "topic": "Jenis data",
+    "question": "Jumlah buku yang dipinjam adalah data kuantitatif ...",
+    "options": [
+      "Kontinu",
+      "Nominal",
+      "Diskrit",
+      "Ordinal"
+    ],
+    "answer": "Diskrit",
+    "feedback": "Hasil cacah diskrit; hasil pengukuran kontinu dapat mengambil nilai pecahan.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-D05",
+    "module": "M01",
+    "kind": "diagnostik",
+    "topic": "Kualitas data",
+    "question": "Satu peserta mengisi survei dua kali. Langkah awal terbaik?",
+    "options": [
+      "Langsung menghapus semua data",
+      "Mengganti seluruh nilai menjadi nol",
+      "Menyimpulkan hasil pasti berlaku umum",
+      "Periksa kemungkinan duplikasi"
+    ],
+    "answer": "Periksa kemungkinan duplikasi",
+    "feedback": "Audit data dan konteks sampel sebelum analisis; jangan mengubah data tanpa dasar.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M02-D01",
+    "module": "M02",
+    "kind": "diagnostik",
+    "topic": "Frekuensi",
+    "question": "Data [1, 1, 2, 3, 3, 3]. Frekuensi nilai 3 adalah ...",
+    "options": [
+      "1",
+      "6",
+      "2",
+      "3"
+    ],
+    "answer": "3",
+    "feedback": "Hitung jumlah kemunculan nilai yang dimaksud.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-D02",
+    "module": "M02",
+    "kind": "diagnostik",
+    "topic": "Frekuensi relatif",
+    "question": "Dari 20 pengamatan, 5 ada pada kategori A. Persentase kategori A?",
+    "options": [
+      "50%",
+      "10%",
+      "25%",
+      "75%"
+    ],
+    "answer": "25%",
+    "feedback": "5/20 × 100% = 25%.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-D03",
+    "module": "M02",
+    "kind": "diagnostik",
+    "topic": "Kumulatif",
+    "question": "Frekuensi tiga kelas berurutan: 4, 6, 10. Kumulatif sampai kelas kedua?",
+    "options": [
+      "4",
+      "20",
+      "10",
+      "6"
+    ],
+    "answer": "10",
+    "feedback": "Jumlahkan frekuensi dari kelas pertama sampai kelas yang diminta.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-D04",
+    "module": "M02",
+    "kind": "diagnostik",
+    "topic": "Kelas interval",
+    "question": "Titik tengah kelas 10–19 adalah ...",
+    "options": [
+      "14.5",
+      "19",
+      "10",
+      "29"
+    ],
+    "answer": "14.5",
+    "feedback": "Titik tengah = (batas bawah + batas atas)/2.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-D05",
+    "module": "M02",
+    "kind": "diagnostik",
+    "topic": "Grafik",
+    "question": "Visual yang paling langsung sesuai untuk nilai tes kontinu yang dikelompokkan adalah ...",
+    "options": [
+      "Diagram garis waktu",
+      "Diagram lingkaran",
+      "Histogram",
+      "Diagram batang kategori"
+    ],
+    "answer": "Histogram",
+    "feedback": "Pilih visual sesuai jenis variabel dan tujuan perbandingan.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M03-D01",
+    "module": "M03",
+    "kind": "diagnostik",
+    "topic": "Mean",
+    "question": "Mean dari [2, 4, 6, 8] adalah ...",
+    "options": [
+      "8",
+      "2",
+      "20",
+      "5"
+    ],
+    "answer": "5",
+    "feedback": "Σx/n = 20/4.",
+    "difficulty": "Dasar",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-D02",
+    "module": "M03",
+    "kind": "diagnostik",
+    "topic": "Median",
+    "question": "Median data [3, 7, 9, 15] adalah ...",
+    "options": [
+      "15",
+      "9",
+      "7",
+      "8.0"
+    ],
+    "answer": "8.0",
+    "feedback": "Rata-ratakan dua nilai di tengah setelah pengurutan.",
+    "difficulty": "Dasar",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-D03",
+    "module": "M03",
+    "kind": "diagnostik",
+    "topic": "Modus",
+    "question": "Modus data [1, 3, 3, 5, 7] adalah ...",
+    "options": [
+      "5",
+      "1",
+      "3",
+      "7"
+    ],
+    "answer": "3",
+    "feedback": "Modus merupakan nilai yang paling sering muncul.",
+    "difficulty": "Menengah",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-D04",
+    "module": "M03",
+    "kind": "diagnostik",
+    "topic": "Mean tertimbang",
+    "question": "Sebanyak 1 peserta mendapat 60, 3 peserta mendapat 80. Mean gabungan?",
+    "options": [
+      "80",
+      "70",
+      "60",
+      "75"
+    ],
+    "answer": "75",
+    "feedback": "Gunakan bobot frekuensi: (a+3b)/4.",
+    "difficulty": "Menengah",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-D05",
+    "module": "M03",
+    "kind": "diagnostik",
+    "topic": "Pencilan",
+    "question": "Empat durasi 10, 12, 14, 100 menit memiliki nilai ekstrem. Ukuran pusat yang lebih tahan terhadap pencilan?",
+    "options": [
+      "Median",
+      "Mean",
+      "Varians",
+      "Jangkauan"
+    ],
+    "answer": "Median",
+    "feedback": "Median menggunakan posisi data, bukan besarnya nilai ekstrem.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M04-D01",
+    "module": "M04",
+    "kind": "diagnostik",
+    "topic": "Kuartil",
+    "question": "Q2 data [10, 20, 30, 40, 50, 60, 70] adalah ...",
+    "options": [
+      "70",
+      "40",
+      "60",
+      "20"
+    ],
+    "answer": "40",
+    "feedback": "Q2 sama dengan median.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-D02",
+    "module": "M04",
+    "kind": "diagnostik",
+    "topic": "Kuartil",
+    "question": "Dengan posisi p(n+1), Q1 dari [10, 20, 30, 40, 50, 60, 70] adalah ...",
+    "options": [
+      "10",
+      "60",
+      "40",
+      "20"
+    ],
+    "answer": "20",
+    "feedback": "Untuk n=7, posisi Q1 = 0,25×8 = 2.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-D03",
+    "module": "M04",
+    "kind": "diagnostik",
+    "topic": "Persentil",
+    "question": "Dengan posisi p(n+1), P20 dari [10, 20, 30, 40, 50, 60, 70, 80, 90] adalah ...",
+    "options": [
+      "30",
+      "50",
+      "20",
+      "40"
+    ],
+    "answer": "20",
+    "feedback": "Posisi = 20/100 × 10 = 2.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-D04",
+    "module": "M04",
+    "kind": "diagnostik",
+    "topic": "IQR",
+    "question": "Jika Q1=12 dan Q3=24, IQR adalah ...",
+    "options": [
+      "24",
+      "6",
+      "36",
+      "12"
+    ],
+    "answer": "12",
+    "feedback": "IQR = Q3 − Q1, berbeda dari semi-IQR.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-D05",
+    "module": "M04",
+    "kind": "diagnostik",
+    "topic": "Interpretasi letak",
+    "question": "Peserta berada pada persentil 70. Apa interpretasi pendekatannya? ",
+    "options": [
+      "Sekitar 70% data berada pada atau di bawah posisi tersebut",
+      "Skornya pasti sama dengan nilai persentil",
+      "Seluruh peserta lain mendapat nilai lebih rendah",
+      "Nilai rata-rata kelas sama dengan persentil"
+    ],
+    "answer": "Sekitar 70% data berada pada atau di bawah posisi tersebut",
+    "feedback": "Persentil menunjukkan posisi relatif; ikatan nilai dan metode kuantil dapat memengaruhi interpretasi.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M05-D01",
+    "module": "M05",
+    "kind": "diagnostik",
+    "topic": "Jangkauan",
+    "question": "Jangkauan data [2, 4, 10] adalah ...",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "2"
+    ],
+    "answer": "8",
+    "feedback": "Maksimum dikurangi minimum.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-D02",
+    "module": "M05",
+    "kind": "diagnostik",
+    "topic": "Varians sampel",
+    "question": "Varians sampel data [2, 4, 6] (penyebut n−1) adalah ...",
+    "options": [
+      "4",
+      "3",
+      "8",
+      "2"
+    ],
+    "answer": "4",
+    "feedback": "Jumlah kuadrat deviasi = 8, dibagi 2 = 4.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-D03",
+    "module": "M05",
+    "kind": "diagnostik",
+    "topic": "Simpangan baku",
+    "question": "Jika varians sampel 9, simpangan bakunya ...",
+    "options": [
+      "9",
+      "10",
+      "6",
+      "3"
+    ],
+    "answer": "3",
+    "feedback": "Simpangan baku adalah akar kuadrat varians.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-D04",
+    "module": "M05",
+    "kind": "diagnostik",
+    "topic": "Interpretasi penyebaran",
+    "question": "Dua kelas memiliki mean 70. SD A=2 dan SD B=8. Kelompok lebih homogen berdasarkan SD adalah ...",
+    "options": [
+      "Sama",
+      "Tidak dapat dihitung",
+      "A",
+      "B"
+    ],
+    "answer": "A",
+    "feedback": "SD yang lebih kecil menunjukkan penyebaran lebih sempit pada skala sama.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-D05",
+    "module": "M05",
+    "kind": "diagnostik",
+    "topic": "Varians vs simpangan baku",
+    "question": "Variabel diukur dalam satuan menit. Satuan varians adalah ...",
+    "options": [
+      "Tanpa satuan",
+      "menit kuadrat",
+      "menit",
+      "Persen"
+    ],
+    "answer": "menit kuadrat",
+    "feedback": "Varians menjumlahkan deviasi yang dikuadratkan; SD kembali ke satuan asli.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M06-D01",
+    "module": "M06",
+    "kind": "diagnostik",
+    "topic": "Bentuk distribusi",
+    "question": "Sebagian besar skor rendah, beberapa sangat tinggi. Ekor panjang ke kanan menunjukkan ...",
+    "options": [
+      "Skewness negatif",
+      "Varians nol",
+      "Skewness positif",
+      "Simetri"
+    ],
+    "answer": "Skewness positif",
+    "feedback": "Arah ekor menentukan arah skewness; simetri tidak menjamin normalitas.",
+    "difficulty": "Dasar",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-D02",
+    "module": "M06",
+    "kind": "diagnostik",
+    "topic": "Normal",
+    "question": "Distribusi normal dengan μ=70, σ=5. Sekitar 95% nilai berada pada ...",
+    "options": [
+      "70–75",
+      "55–85",
+      "65–75",
+      "60–80"
+    ],
+    "answer": "60–80",
+    "feedback": "Untuk model normal, sekitar 95% berada dalam dua simpangan baku.",
+    "difficulty": "Dasar",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-D03",
+    "module": "M06",
+    "kind": "diagnostik",
+    "topic": "Skor baku",
+    "question": "Jika x=80, μ=70, σ=5, z adalah ...",
+    "options": [
+      "3",
+      "-2",
+      "2",
+      "1"
+    ],
+    "answer": "2",
+    "feedback": "z=(x−μ)/σ. Perhatikan tanda.",
+    "difficulty": "Menengah",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-D04",
+    "module": "M06",
+    "kind": "diagnostik",
+    "topic": "Interpretasi z",
+    "question": "z=-2 menyatakan ...",
+    "options": [
+      "Jumlah observasi",
+      "Nilai persen",
+      "2 simpangan baku di bawah mean",
+      "Nilai mentah"
+    ],
+    "answer": "2 simpangan baku di bawah mean",
+    "feedback": "z menyatakan jarak standar dari mean.",
+    "difficulty": "Menengah",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-D05",
+    "module": "M06",
+    "kind": "diagnostik",
+    "topic": "Model normal",
+    "question": "Apakah semua histogram simetris pasti normal?",
+    "options": [
+      "Tidak",
+      "Ya, selalu",
+      "Ya, jika n=2",
+      "Ya, jika satuan sama"
+    ],
+    "answer": "Tidak",
+    "feedback": "Normal adalah model khusus; cek bentuk distribusi dan asumsi yang relevan.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M07-D01",
+    "module": "M07",
+    "kind": "diagnostik",
+    "topic": "Peluang",
+    "question": "Kotak berisi 2 bola merah dari 6 bola. Peluang mengambil merah secara acak?",
+    "options": [
+      "1/6",
+      "1/3",
+      "1",
+      "2/3"
+    ],
+    "answer": "1/3",
+    "feedback": "Peluang = jumlah hasil sesuai / semua hasil yang sama mungkin.",
+    "difficulty": "Dasar",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-D02",
+    "module": "M07",
+    "kind": "diagnostik",
+    "topic": "Komplemen",
+    "question": "P(A)=20%. P(bukan A)?",
+    "options": [
+      "80%",
+      "100%",
+      "0%",
+      "20%"
+    ],
+    "answer": "80%",
+    "feedback": "Komplemen = 100% − P(A).",
+    "difficulty": "Dasar",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-D03",
+    "module": "M07",
+    "kind": "diagnostik",
+    "topic": "Permutasi",
+    "question": "Dari 4 orang dipilih ketua dan wakil, tanpa rangkap jabatan. Banyak susunan?",
+    "options": [
+      "12",
+      "4",
+      "6",
+      "16"
+    ],
+    "answer": "12",
+    "feedback": "Urutan jabatan penting: n(n−1).",
+    "difficulty": "Menengah",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-D04",
+    "module": "M07",
+    "kind": "diagnostik",
+    "topic": "Kombinasi",
+    "question": "Dari 4 orang dipilih 2 anggota tanpa jabatan. Banyak tim?",
+    "options": [
+      "12",
+      "16",
+      "6",
+      "4"
+    ],
+    "answer": "6",
+    "feedback": "Urutan tidak penting: C(n,2)=n(n−1)/2.",
+    "difficulty": "Menengah",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-D05",
+    "module": "M07",
+    "kind": "diagnostik",
+    "topic": "Independensi",
+    "question": "Koin adil dilempar 2 kali secara independen. Peluang semua gambar?",
+    "options": [
+      "1/2",
+      "1",
+      "1/4",
+      "0"
+    ],
+    "answer": "1/4",
+    "feedback": "Kalikan peluang masing-masing kejadian independen.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M08-D01",
+    "module": "M08",
+    "kind": "diagnostik",
+    "topic": "Korelasi",
+    "question": "Korelasi Pearson r=0,8. Interpretasi paling tepat?",
+    "options": [
+      "Hubungan linear negatif",
+      "Tidak ada hubungan linear yang terdeteksi",
+      "Bukti hubungan sebab-akibat",
+      "Hubungan linear positif"
+    ],
+    "answer": "Hubungan linear positif",
+    "feedback": "Tanda korelasi menunjukkan arah hubungan linear, bukan kausalitas.",
+    "difficulty": "Dasar",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-D02",
+    "module": "M08",
+    "kind": "diagnostik",
+    "topic": "Regresi",
+    "question": "Jika ŷ=40+3x, prediksi untuk x=4 adalah ...",
+    "options": [
+      "40",
+      "52",
+      "12",
+      "55"
+    ],
+    "answer": "52",
+    "feedback": "Substitusikan x ke persamaan regresi.",
+    "difficulty": "Dasar",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-D03",
+    "module": "M08",
+    "kind": "diagnostik",
+    "topic": "Residual",
+    "question": "Prediksi 52, nilai observasi 54. Residual (y−ŷ) adalah ...",
+    "options": [
+      "2",
+      "54",
+      "-2",
+      "52"
+    ],
+    "answer": "2",
+    "feedback": "Residual adalah nilai aktual dikurangi prediksi.",
+    "difficulty": "Menengah",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-D04",
+    "module": "M08",
+    "kind": "diagnostik",
+    "topic": "Interpretasi data",
+    "question": "Rerata awal 60, rerata akhir 70. Berapa selisih rerata?",
+    "options": [
+      "5",
+      "10",
+      "70",
+      "20"
+    ],
+    "answer": "10",
+    "feedback": "Kurangi rerata akhir dengan rerata awal untuk selisih deskriptif.",
+    "difficulty": "Menengah",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-D05",
+    "module": "M08",
+    "kind": "diagnostik",
+    "topic": "Kesimpulan",
+    "question": "Kelompok A mempunyai rerata akhir lebih besar dari B, tanpa data awal. Kesimpulan terbaik?",
+    "options": [
+      "Kesimpulan kausal pasti berlaku untuk semua orang",
+      "Program terbukti menyebabkan seluruh perubahan",
+      "Tidak perlu mempertimbangkan karakteristik sampel",
+      "Ada perbedaan deskriptif; sebab belum dapat ditetapkan"
+    ],
+    "answer": "Ada perbedaan deskriptif; sebab belum dapat ditetapkan",
+    "feedback": "Pisahkan deskripsi dari inferensi dan kausalitas.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M01-F01",
+    "module": "M01",
+    "kind": "formatif",
+    "topic": "Deskriptif/inferensial",
+    "question": "Membuat tabel jumlah guru per kecamatan dari data yang sudah lengkap termasuk ...",
+    "options": [
+      "Sampling acak",
+      "Inferensial",
+      "Deskriptif",
+      "Eksperimen"
+    ],
+    "answer": "Deskriptif",
+    "feedback": "Aktivitas ini hanya meringkas data yang diamati.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-F02",
+    "module": "M01",
+    "kind": "formatif",
+    "topic": "Sampel",
+    "question": "Dari 500 guru sasaran, 50 dipilih untuk survei. Ukuran sampel adalah ...",
+    "options": [
+      "450",
+      "500",
+      "50",
+      "550"
+    ],
+    "answer": "50",
+    "feedback": "Sampel adalah 50 unit yang diamati.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-F03",
+    "module": "M01",
+    "kind": "formatif",
+    "topic": "Skala data",
+    "question": "Skala pengukuran Peringkat lomba (1, 2, 3) adalah ...",
+    "options": [
+      "Rasio",
+      "Nominal",
+      "Interval",
+      "Ordinal"
+    ],
+    "answer": "Ordinal",
+    "feedback": "Peringkat lomba (1, 2, 3) memakai skala ordinal. Perhatikan makna urutan, jarak, dan nol.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-F04",
+    "module": "M01",
+    "kind": "formatif",
+    "topic": "Jenis data",
+    "question": "Durasi pengerjaan tugas dalam detik adalah data kuantitatif ...",
+    "options": [
+      "Ordinal",
+      "Kontinu",
+      "Nominal",
+      "Diskrit"
+    ],
+    "answer": "Kontinu",
+    "feedback": "Hasil cacah diskrit; hasil pengukuran kontinu dapat mengambil nilai pecahan.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-F05",
+    "module": "M01",
+    "kind": "formatif",
+    "topic": "Kualitas data",
+    "question": "Nilai satu peserta kosong. Langkah awal terbaik?",
+    "options": [
+      "Langsung menghapus semua data",
+      "Periksa penyebab data hilang",
+      "Menyimpulkan hasil pasti berlaku umum",
+      "Mengganti seluruh nilai menjadi nol"
+    ],
+    "answer": "Periksa penyebab data hilang",
+    "feedback": "Audit data dan konteks sampel sebelum analisis; jangan mengubah data tanpa dasar.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M02-F01",
+    "module": "M02",
+    "kind": "formatif",
+    "topic": "Frekuensi",
+    "question": "Data [2, 2, 3, 4, 4, 4]. Frekuensi nilai 4 adalah ...",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "1"
+    ],
+    "answer": "3",
+    "feedback": "Hitung jumlah kemunculan nilai yang dimaksud.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-F02",
+    "module": "M02",
+    "kind": "formatif",
+    "topic": "Frekuensi relatif",
+    "question": "Dari 30 pengamatan, 12 ada pada kategori A. Persentase kategori A?",
+    "options": [
+      "75%",
+      "10%",
+      "50%",
+      "40%"
+    ],
+    "answer": "40%",
+    "feedback": "12/30 × 100% = 40%.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-F03",
+    "module": "M02",
+    "kind": "formatif",
+    "topic": "Kumulatif",
+    "question": "Frekuensi tiga kelas berurutan: 5, 7, 8. Kumulatif sampai kelas kedua?",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "20"
+    ],
+    "answer": "12",
+    "feedback": "Jumlahkan frekuensi dari kelas pertama sampai kelas yang diminta.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-F04",
+    "module": "M02",
+    "kind": "formatif",
+    "topic": "Kelas interval",
+    "question": "Titik tengah kelas 20–29 adalah ...",
+    "options": [
+      "49",
+      "24.5",
+      "20",
+      "29"
+    ],
+    "answer": "24.5",
+    "feedback": "Titik tengah = (batas bawah + batas atas)/2.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-F05",
+    "module": "M02",
+    "kind": "formatif",
+    "topic": "Grafik",
+    "question": "Visual yang paling langsung sesuai untuk jumlah peserta pada lima sekolah adalah ...",
+    "options": [
+      "Histogram",
+      "Diagram pencar",
+      "Kurva normal teoritis",
+      "Diagram batang"
+    ],
+    "answer": "Diagram batang",
+    "feedback": "Pilih visual sesuai jenis variabel dan tujuan perbandingan.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M03-F01",
+    "module": "M03",
+    "kind": "formatif",
+    "topic": "Mean",
+    "question": "Mean dari [3, 5, 7, 9] adalah ...",
+    "options": [
+      "24",
+      "3",
+      "9",
+      "6"
+    ],
+    "answer": "6",
+    "feedback": "Σx/n = 24/4.",
+    "difficulty": "Dasar",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-F02",
+    "module": "M03",
+    "kind": "formatif",
+    "topic": "Median",
+    "question": "Median data [4, 8, 10, 16] adalah ...",
+    "options": [
+      "8",
+      "16",
+      "10",
+      "9.0"
+    ],
+    "answer": "9.0",
+    "feedback": "Rata-ratakan dua nilai di tengah setelah pengurutan.",
+    "difficulty": "Dasar",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-F03",
+    "module": "M03",
+    "kind": "formatif",
+    "topic": "Modus",
+    "question": "Modus data [2, 4, 4, 6, 8] adalah ...",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "2"
+    ],
+    "answer": "4",
+    "feedback": "Modus merupakan nilai yang paling sering muncul.",
+    "difficulty": "Menengah",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-F04",
+    "module": "M03",
+    "kind": "formatif",
+    "topic": "Mean tertimbang",
+    "question": "Sebanyak 1 peserta mendapat 65, 3 peserta mendapat 85. Mean gabungan?",
+    "options": [
+      "80",
+      "85",
+      "75",
+      "65"
+    ],
+    "answer": "80",
+    "feedback": "Gunakan bobot frekuensi: (a+3b)/4.",
+    "difficulty": "Menengah",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-F05",
+    "module": "M03",
+    "kind": "formatif",
+    "topic": "Pencilan",
+    "question": "Empat durasi 11, 13, 15, 101 menit memiliki nilai ekstrem. Ukuran pusat yang lebih tahan terhadap pencilan?",
+    "options": [
+      "Varians",
+      "Median",
+      "Jangkauan",
+      "Mean"
+    ],
+    "answer": "Median",
+    "feedback": "Median menggunakan posisi data, bukan besarnya nilai ekstrem.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M04-F01",
+    "module": "M04",
+    "kind": "formatif",
+    "topic": "Kuartil",
+    "question": "Q2 data [11, 21, 31, 41, 51, 61, 71] adalah ...",
+    "options": [
+      "41",
+      "71",
+      "21",
+      "61"
+    ],
+    "answer": "41",
+    "feedback": "Q2 sama dengan median.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-F02",
+    "module": "M04",
+    "kind": "formatif",
+    "topic": "Kuartil",
+    "question": "Dengan posisi p(n+1), Q1 dari [11, 21, 31, 41, 51, 61, 71] adalah ...",
+    "options": [
+      "21",
+      "11",
+      "41",
+      "61"
+    ],
+    "answer": "21",
+    "feedback": "Untuk n=7, posisi Q1 = 0,25×8 = 2.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-F03",
+    "module": "M04",
+    "kind": "formatif",
+    "topic": "Persentil",
+    "question": "Dengan posisi p(n+1), P40 dari [11, 21, 31, 41, 51, 61, 71, 81, 91] adalah ...",
+    "options": [
+      "51",
+      "61",
+      "71",
+      "41"
+    ],
+    "answer": "41",
+    "feedback": "Posisi = 40/100 × 10 = 4.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-F04",
+    "module": "M04",
+    "kind": "formatif",
+    "topic": "IQR",
+    "question": "Jika Q1=13 dan Q3=27, IQR adalah ...",
+    "options": [
+      "7",
+      "27",
+      "40",
+      "14"
+    ],
+    "answer": "14",
+    "feedback": "IQR = Q3 − Q1, berbeda dari semi-IQR.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-F05",
+    "module": "M04",
+    "kind": "formatif",
+    "topic": "Interpretasi letak",
+    "question": "Peserta berada pada persentil 75. Apa interpretasi pendekatannya? ",
+    "options": [
+      "Nilai rata-rata kelas sama dengan persentil",
+      "Sekitar 75% data berada pada atau di bawah posisi tersebut",
+      "Seluruh peserta lain mendapat nilai lebih rendah",
+      "Skornya pasti sama dengan nilai persentil"
+    ],
+    "answer": "Sekitar 75% data berada pada atau di bawah posisi tersebut",
+    "feedback": "Persentil menunjukkan posisi relatif; ikatan nilai dan metode kuantil dapat memengaruhi interpretasi.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M05-F01",
+    "module": "M05",
+    "kind": "formatif",
+    "topic": "Jangkauan",
+    "question": "Jangkauan data [3, 5, 11] adalah ...",
+    "options": [
+      "2",
+      "10",
+      "12",
+      "8"
+    ],
+    "answer": "8",
+    "feedback": "Maksimum dikurangi minimum.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-F02",
+    "module": "M05",
+    "kind": "formatif",
+    "topic": "Varians sampel",
+    "question": "Varians sampel data [3, 5, 7] (penyebut n−1) adalah ...",
+    "options": [
+      "3",
+      "8",
+      "4",
+      "2"
+    ],
+    "answer": "4",
+    "feedback": "Jumlah kuadrat deviasi = 8, dibagi 2 = 4.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-F03",
+    "module": "M05",
+    "kind": "formatif",
+    "topic": "Simpangan baku",
+    "question": "Jika varians sampel 16, simpangan bakunya ...",
+    "options": [
+      "16",
+      "17",
+      "4",
+      "8"
+    ],
+    "answer": "4",
+    "feedback": "Simpangan baku adalah akar kuadrat varians.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-F04",
+    "module": "M05",
+    "kind": "formatif",
+    "topic": "Interpretasi penyebaran",
+    "question": "Dua kelas memiliki mean 71. SD A=3 dan SD B=9. Kelompok lebih homogen berdasarkan SD adalah ...",
+    "options": [
+      "A",
+      "B",
+      "Tidak dapat dihitung",
+      "Sama"
+    ],
+    "answer": "A",
+    "feedback": "SD yang lebih kecil menunjukkan penyebaran lebih sempit pada skala sama.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-F05",
+    "module": "M05",
+    "kind": "formatif",
+    "topic": "Varians vs simpangan baku",
+    "question": "Variabel diukur dalam satuan cm. Satuan varians adalah ...",
+    "options": [
+      "Persen",
+      "cm kuadrat",
+      "Tanpa satuan",
+      "cm"
+    ],
+    "answer": "cm kuadrat",
+    "feedback": "Varians menjumlahkan deviasi yang dikuadratkan; SD kembali ke satuan asli.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M06-F01",
+    "module": "M06",
+    "kind": "formatif",
+    "topic": "Bentuk distribusi",
+    "question": "Sebagian besar skor tinggi, beberapa sangat rendah. Ekor panjang ke kiri menunjukkan ...",
+    "options": [
+      "Simetri",
+      "Skewness positif",
+      "Skewness negatif",
+      "Varians nol"
+    ],
+    "answer": "Skewness negatif",
+    "feedback": "Arah ekor menentukan arah skewness; simetri tidak menjamin normalitas.",
+    "difficulty": "Dasar",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-F02",
+    "module": "M06",
+    "kind": "formatif",
+    "topic": "Normal",
+    "question": "Distribusi normal dengan μ=60, σ=4. Sekitar 95% nilai berada pada ...",
+    "options": [
+      "56–64",
+      "48–72",
+      "52–68",
+      "60–64"
+    ],
+    "answer": "52–68",
+    "feedback": "Untuk model normal, sekitar 95% berada dalam dua simpangan baku.",
+    "difficulty": "Dasar",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-F03",
+    "module": "M06",
+    "kind": "formatif",
+    "topic": "Skor baku",
+    "question": "Jika x=56, μ=60, σ=4, z adalah ...",
+    "options": [
+      "1",
+      "0",
+      "-2",
+      "-1"
+    ],
+    "answer": "-1",
+    "feedback": "z=(x−μ)/σ. Perhatikan tanda.",
+    "difficulty": "Menengah",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-F04",
+    "module": "M06",
+    "kind": "formatif",
+    "topic": "Interpretasi z",
+    "question": "z=1 menyatakan ...",
+    "options": [
+      "1 simpangan baku di atas mean",
+      "Jumlah observasi",
+      "Nilai persen",
+      "Nilai mentah"
+    ],
+    "answer": "1 simpangan baku di atas mean",
+    "feedback": "z menyatakan jarak standar dari mean.",
+    "difficulty": "Menengah",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-F05",
+    "module": "M06",
+    "kind": "formatif",
+    "topic": "Model normal",
+    "question": "Apakah mean dan median yang sama membuktikan normalitas?",
+    "options": [
+      "Ya, selalu",
+      "Tidak",
+      "Ya, jika n=2",
+      "Ya, jika satuan sama"
+    ],
+    "answer": "Tidak",
+    "feedback": "Normal adalah model khusus; cek bentuk distribusi dan asumsi yang relevan.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M07-F01",
+    "module": "M07",
+    "kind": "formatif",
+    "topic": "Peluang",
+    "question": "Kotak berisi 3 bola merah dari 8 bola. Peluang mengambil merah secara acak?",
+    "options": [
+      "1/8",
+      "5/8",
+      "1",
+      "3/8"
+    ],
+    "answer": "3/8",
+    "feedback": "Peluang = jumlah hasil sesuai / semua hasil yang sama mungkin.",
+    "difficulty": "Dasar",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-F02",
+    "module": "M07",
+    "kind": "formatif",
+    "topic": "Komplemen",
+    "question": "P(A)=30%. P(bukan A)?",
+    "options": [
+      "30%",
+      "100%",
+      "70%",
+      "0%"
+    ],
+    "answer": "70%",
+    "feedback": "Komplemen = 100% − P(A).",
+    "difficulty": "Dasar",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-F03",
+    "module": "M07",
+    "kind": "formatif",
+    "topic": "Permutasi",
+    "question": "Dari 5 orang dipilih ketua dan wakil, tanpa rangkap jabatan. Banyak susunan?",
+    "options": [
+      "10",
+      "25",
+      "20",
+      "5"
+    ],
+    "answer": "20",
+    "feedback": "Urutan jabatan penting: n(n−1).",
+    "difficulty": "Menengah",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-F04",
+    "module": "M07",
+    "kind": "formatif",
+    "topic": "Kombinasi",
+    "question": "Dari 5 orang dipilih 2 anggota tanpa jabatan. Banyak tim?",
+    "options": [
+      "5",
+      "10",
+      "25",
+      "20"
+    ],
+    "answer": "10",
+    "feedback": "Urutan tidak penting: C(n,2)=n(n−1)/2.",
+    "difficulty": "Menengah",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-F05",
+    "module": "M07",
+    "kind": "formatif",
+    "topic": "Independensi",
+    "question": "Koin adil dilempar 3 kali secara independen. Peluang semua gambar?",
+    "options": [
+      "0",
+      "1/8",
+      "1/2",
+      "1"
+    ],
+    "answer": "1/8",
+    "feedback": "Kalikan peluang masing-masing kejadian independen.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M08-F01",
+    "module": "M08",
+    "kind": "formatif",
+    "topic": "Korelasi",
+    "question": "Korelasi Pearson r=−0,7. Interpretasi paling tepat?",
+    "options": [
+      "Tidak ada hubungan linear yang terdeteksi",
+      "Bukti hubungan sebab-akibat",
+      "Hubungan linear positif",
+      "Hubungan linear negatif"
+    ],
+    "answer": "Hubungan linear negatif",
+    "feedback": "Tanda korelasi menunjukkan arah hubungan linear, bukan kausalitas.",
+    "difficulty": "Dasar",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-F02",
+    "module": "M08",
+    "kind": "formatif",
+    "topic": "Regresi",
+    "question": "Jika ŷ=45+4x, prediksi untuk x=5 adalah ...",
+    "options": [
+      "45",
+      "69",
+      "20",
+      "65"
+    ],
+    "answer": "65",
+    "feedback": "Substitusikan x ke persamaan regresi.",
+    "difficulty": "Dasar",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-F03",
+    "module": "M08",
+    "kind": "formatif",
+    "topic": "Residual",
+    "question": "Prediksi 65, nilai observasi 68. Residual (y−ŷ) adalah ...",
+    "options": [
+      "-3",
+      "68",
+      "65",
+      "3"
+    ],
+    "answer": "3",
+    "feedback": "Residual adalah nilai aktual dikurangi prediksi.",
+    "difficulty": "Menengah",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-F04",
+    "module": "M08",
+    "kind": "formatif",
+    "topic": "Interpretasi data",
+    "question": "Rerata awal 61, rerata akhir 71. Berapa selisih rerata?",
+    "options": [
+      "10",
+      "20",
+      "5",
+      "71"
+    ],
+    "answer": "10",
+    "feedback": "Kurangi rerata akhir dengan rerata awal untuk selisih deskriptif.",
+    "difficulty": "Menengah",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-F05",
+    "module": "M08",
+    "kind": "formatif",
+    "topic": "Kesimpulan",
+    "question": "Setelah pelatihan, rerata skor meningkat pada satu kelompok. Kesimpulan terbaik?",
+    "options": [
+      "Tidak perlu mempertimbangkan karakteristik sampel",
+      "Ada kenaikan deskriptif; efektivitas kausal belum terbukti",
+      "Kesimpulan kausal pasti berlaku untuk semua orang",
+      "Program terbukti menyebabkan seluruh perubahan"
+    ],
+    "answer": "Ada kenaikan deskriptif; efektivitas kausal belum terbukti",
+    "feedback": "Pisahkan deskripsi dari inferensi dan kausalitas.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M01-S01",
+    "module": "M01",
+    "kind": "sumatif",
+    "topic": "Deskriptif/inferensial",
+    "question": "Meringkas median waktu belajar peserta yang diamati termasuk ...",
+    "options": [
+      "Eksperimen",
+      "Deskriptif",
+      "Sampling acak",
+      "Inferensial"
+    ],
+    "answer": "Deskriptif",
+    "feedback": "Aktivitas ini hanya meringkas data yang diamati.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-S02",
+    "module": "M01",
+    "kind": "sumatif",
+    "topic": "Sampel",
+    "question": "Dari 800 guru sasaran, 80 dipilih untuk survei. Ukuran sampel adalah ...",
+    "options": [
+      "80",
+      "720",
+      "800",
+      "880"
+    ],
+    "answer": "80",
+    "feedback": "Sampel adalah 80 unit yang diamati.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-S03",
+    "module": "M01",
+    "kind": "sumatif",
+    "topic": "Skala data",
+    "question": "Skala pengukuran Suhu Celsius adalah ...",
+    "options": [
+      "Interval",
+      "Rasio",
+      "Nominal",
+      "Ordinal"
+    ],
+    "answer": "Interval",
+    "feedback": "Suhu Celsius memakai skala interval. Perhatikan makna urutan, jarak, dan nol.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-S04",
+    "module": "M01",
+    "kind": "sumatif",
+    "topic": "Jenis data",
+    "question": "Jumlah peserta hadir adalah data kuantitatif ...",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Diskrit",
+      "Kontinu"
+    ],
+    "answer": "Diskrit",
+    "feedback": "Hasil cacah diskrit; hasil pengukuran kontinu dapat mengambil nilai pecahan.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M01-S05",
+    "module": "M01",
+    "kind": "sumatif",
+    "topic": "Kualitas data",
+    "question": "Semua responden dari satu kelas tetapi sasaran semua kelas. Langkah terbaik?",
+    "options": [
+      "Menyimpulkan hasil pasti berlaku umum",
+      "Mengganti seluruh nilai menjadi nol",
+      "Evaluasi bias keterwakilan",
+      "Langsung menghapus semua data"
+    ],
+    "answer": "Evaluasi bias keterwakilan",
+    "feedback": "Audit data dan konteks sampel sebelum analisis; jangan mengubah data tanpa dasar.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 1, hlm. 1–9"
+  },
+  {
+    "id": "M02-S01",
+    "module": "M02",
+    "kind": "sumatif",
+    "topic": "Frekuensi",
+    "question": "Data [5, 5, 6, 7, 7, 7]. Frekuensi nilai 7 adalah ...",
+    "options": [
+      "1",
+      "6",
+      "3",
+      "2"
+    ],
+    "answer": "3",
+    "feedback": "Hitung jumlah kemunculan nilai yang dimaksud.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-S02",
+    "module": "M02",
+    "kind": "sumatif",
+    "topic": "Frekuensi relatif",
+    "question": "Dari 40 pengamatan, 10 ada pada kategori A. Persentase kategori A?",
+    "options": [
+      "10%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "answer": "25%",
+    "feedback": "10/40 × 100% = 25%.",
+    "difficulty": "Dasar",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-S03",
+    "module": "M02",
+    "kind": "sumatif",
+    "topic": "Kumulatif",
+    "question": "Frekuensi tiga kelas berurutan: 3, 9, 8. Kumulatif sampai kelas kedua?",
+    "options": [
+      "3",
+      "20",
+      "9",
+      "12"
+    ],
+    "answer": "12",
+    "feedback": "Jumlahkan frekuensi dari kelas pertama sampai kelas yang diminta.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-S04",
+    "module": "M02",
+    "kind": "sumatif",
+    "topic": "Kelas interval",
+    "question": "Titik tengah kelas 30–39 adalah ...",
+    "options": [
+      "69",
+      "39",
+      "34.5",
+      "30"
+    ],
+    "answer": "34.5",
+    "feedback": "Titik tengah = (batas bawah + batas atas)/2.",
+    "difficulty": "Menengah",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M02-S05",
+    "module": "M02",
+    "kind": "sumatif",
+    "topic": "Grafik",
+    "question": "Visual yang paling langsung sesuai untuk perkembangan rerata bulanan adalah ...",
+    "options": [
+      "Diagram lingkaran",
+      "Diagram garis",
+      "Diagram pencar tanpa waktu",
+      "Histogram"
+    ],
+    "answer": "Diagram garis",
+    "feedback": "Pilih visual sesuai jenis variabel dan tujuan perbandingan.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 1, hlm. 9–15; Bab 2, hlm. 17–30"
+  },
+  {
+    "id": "M03-S01",
+    "module": "M03",
+    "kind": "sumatif",
+    "topic": "Mean",
+    "question": "Mean dari [4, 6, 8, 10] adalah ...",
+    "options": [
+      "28",
+      "7",
+      "10",
+      "4"
+    ],
+    "answer": "7",
+    "feedback": "Σx/n = 28/4.",
+    "difficulty": "Dasar",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-S02",
+    "module": "M03",
+    "kind": "sumatif",
+    "topic": "Median",
+    "question": "Median data [5, 9, 11, 17] adalah ...",
+    "options": [
+      "17",
+      "11",
+      "9",
+      "10.0"
+    ],
+    "answer": "10.0",
+    "feedback": "Rata-ratakan dua nilai di tengah setelah pengurutan.",
+    "difficulty": "Dasar",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-S03",
+    "module": "M03",
+    "kind": "sumatif",
+    "topic": "Modus",
+    "question": "Modus data [3, 5, 5, 7, 9] adalah ...",
+    "options": [
+      "7",
+      "3",
+      "5",
+      "9"
+    ],
+    "answer": "5",
+    "feedback": "Modus merupakan nilai yang paling sering muncul.",
+    "difficulty": "Menengah",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-S04",
+    "module": "M03",
+    "kind": "sumatif",
+    "topic": "Mean tertimbang",
+    "question": "Sebanyak 1 peserta mendapat 70, 3 peserta mendapat 90. Mean gabungan?",
+    "options": [
+      "85",
+      "90",
+      "80",
+      "70"
+    ],
+    "answer": "85",
+    "feedback": "Gunakan bobot frekuensi: (a+3b)/4.",
+    "difficulty": "Menengah",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M03-S05",
+    "module": "M03",
+    "kind": "sumatif",
+    "topic": "Pencilan",
+    "question": "Empat durasi 12, 14, 16, 102 menit memiliki nilai ekstrem. Ukuran pusat yang lebih tahan terhadap pencilan?",
+    "options": [
+      "Median",
+      "Varians",
+      "Jangkauan",
+      "Mean"
+    ],
+    "answer": "Median",
+    "feedback": "Median menggunakan posisi data, bukan besarnya nilai ekstrem.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 3, hlm. 31–41"
+  },
+  {
+    "id": "M04-S01",
+    "module": "M04",
+    "kind": "sumatif",
+    "topic": "Kuartil",
+    "question": "Q2 data [12, 22, 32, 42, 52, 62, 72] adalah ...",
+    "options": [
+      "62",
+      "42",
+      "22",
+      "72"
+    ],
+    "answer": "42",
+    "feedback": "Q2 sama dengan median.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-S02",
+    "module": "M04",
+    "kind": "sumatif",
+    "topic": "Kuartil",
+    "question": "Dengan posisi p(n+1), Q1 dari [12, 22, 32, 42, 52, 62, 72] adalah ...",
+    "options": [
+      "42",
+      "62",
+      "12",
+      "22"
+    ],
+    "answer": "22",
+    "feedback": "Untuk n=7, posisi Q1 = 0,25×8 = 2.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-S03",
+    "module": "M04",
+    "kind": "sumatif",
+    "topic": "Persentil",
+    "question": "Dengan posisi p(n+1), P70 dari [12, 22, 32, 42, 52, 62, 72, 82, 92] adalah ...",
+    "options": [
+      "82",
+      "12",
+      "92",
+      "72"
+    ],
+    "answer": "72",
+    "feedback": "Posisi = 70/100 × 10 = 7.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-S04",
+    "module": "M04",
+    "kind": "sumatif",
+    "topic": "IQR",
+    "question": "Jika Q1=14 dan Q3=30, IQR adalah ...",
+    "options": [
+      "30",
+      "44",
+      "16",
+      "8"
+    ],
+    "answer": "16",
+    "feedback": "IQR = Q3 − Q1, berbeda dari semi-IQR.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M04-S05",
+    "module": "M04",
+    "kind": "sumatif",
+    "topic": "Interpretasi letak",
+    "question": "Peserta berada pada persentil 80. Apa interpretasi pendekatannya? ",
+    "options": [
+      "Seluruh peserta lain mendapat nilai lebih rendah",
+      "Skornya pasti sama dengan nilai persentil",
+      "Nilai rata-rata kelas sama dengan persentil",
+      "Sekitar 80% data berada pada atau di bawah posisi tersebut"
+    ],
+    "answer": "Sekitar 80% data berada pada atau di bawah posisi tersebut",
+    "feedback": "Persentil menunjukkan posisi relatif; ikatan nilai dan metode kuantil dapat memengaruhi interpretasi.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 4, hlm. 48–49; Bab 5, hlm. 63–66; desil dan interpolasi merupakan pengayaan konvensi ILA"
+  },
+  {
+    "id": "M05-S01",
+    "module": "M05",
+    "kind": "sumatif",
+    "topic": "Jangkauan",
+    "question": "Jangkauan data [4, 6, 12] adalah ...",
+    "options": [
+      "12",
+      "2",
+      "8",
+      "10"
+    ],
+    "answer": "8",
+    "feedback": "Maksimum dikurangi minimum.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-S02",
+    "module": "M05",
+    "kind": "sumatif",
+    "topic": "Varians sampel",
+    "question": "Varians sampel data [4, 6, 8] (penyebut n−1) adalah ...",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "8"
+    ],
+    "answer": "4",
+    "feedback": "Jumlah kuadrat deviasi = 8, dibagi 2 = 4.",
+    "difficulty": "Dasar",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-S03",
+    "module": "M05",
+    "kind": "sumatif",
+    "topic": "Simpangan baku",
+    "question": "Jika varians sampel 25, simpangan bakunya ...",
+    "options": [
+      "25",
+      "5",
+      "26",
+      "10"
+    ],
+    "answer": "5",
+    "feedback": "Simpangan baku adalah akar kuadrat varians.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-S04",
+    "module": "M05",
+    "kind": "sumatif",
+    "topic": "Interpretasi penyebaran",
+    "question": "Dua kelas memiliki mean 72. SD A=4 dan SD B=10. Kelompok lebih homogen berdasarkan SD adalah ...",
+    "options": [
+      "Sama",
+      "A",
+      "Tidak dapat dihitung",
+      "B"
+    ],
+    "answer": "A",
+    "feedback": "SD yang lebih kecil menunjukkan penyebaran lebih sempit pada skala sama.",
+    "difficulty": "Menengah",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M05-S05",
+    "module": "M05",
+    "kind": "sumatif",
+    "topic": "Varians vs simpangan baku",
+    "question": "Variabel diukur dalam satuan kg. Satuan varians adalah ...",
+    "options": [
+      "kg",
+      "Persen",
+      "Tanpa satuan",
+      "kg kuadrat"
+    ],
+    "answer": "kg kuadrat",
+    "feedback": "Varians menjumlahkan deviasi yang dikuadratkan; SD kembali ke satuan asli.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 4, hlm. 43–57"
+  },
+  {
+    "id": "M06-S01",
+    "module": "M06",
+    "kind": "sumatif",
+    "topic": "Bentuk distribusi",
+    "question": "Ekor kiri dan kanan relatif seimbang menunjukkan ...",
+    "options": [
+      "Varians nol",
+      "Simetri",
+      "Skewness positif",
+      "Skewness negatif"
+    ],
+    "answer": "Simetri",
+    "feedback": "Arah ekor menentukan arah skewness; simetri tidak menjamin normalitas.",
+    "difficulty": "Dasar",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-S02",
+    "module": "M06",
+    "kind": "sumatif",
+    "topic": "Normal",
+    "question": "Distribusi normal dengan μ=80, σ=6. Sekitar 95% nilai berada pada ...",
+    "options": [
+      "80–86",
+      "74–86",
+      "68–92",
+      "62–98"
+    ],
+    "answer": "68–92",
+    "feedback": "Untuk model normal, sekitar 95% berada dalam dua simpangan baku.",
+    "difficulty": "Dasar",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-S03",
+    "module": "M06",
+    "kind": "sumatif",
+    "topic": "Skor baku",
+    "question": "Jika x=98, μ=80, σ=6, z adalah ...",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "-3"
+    ],
+    "answer": "3",
+    "feedback": "z=(x−μ)/σ. Perhatikan tanda.",
+    "difficulty": "Menengah",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-S04",
+    "module": "M06",
+    "kind": "sumatif",
+    "topic": "Interpretasi z",
+    "question": "z=-3 menyatakan ...",
+    "options": [
+      "Jumlah observasi",
+      "Nilai persen",
+      "Nilai mentah",
+      "3 simpangan baku di bawah mean"
+    ],
+    "answer": "3 simpangan baku di bawah mean",
+    "feedback": "z menyatakan jarak standar dari mean.",
+    "difficulty": "Menengah",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M06-S05",
+    "module": "M06",
+    "kind": "sumatif",
+    "topic": "Model normal",
+    "question": "Apakah aturan 68–95–99,7 berlaku persis untuk semua distribusi?",
+    "options": [
+      "Ya, selalu",
+      "Ya, jika satuan sama",
+      "Tidak",
+      "Ya, jika n=2"
+    ],
+    "answer": "Tidak",
+    "feedback": "Normal adalah model khusus; cek bentuk distribusi dan asumsi yang relevan.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 5, hlm. 59–69; Bab 8, hlm. 106–109"
+  },
+  {
+    "id": "M07-S01",
+    "module": "M07",
+    "kind": "sumatif",
+    "topic": "Peluang",
+    "question": "Kotak berisi 4 bola merah dari 10 bola. Peluang mengambil merah secara acak?",
+    "options": [
+      "1",
+      "3/5",
+      "2/5",
+      "1/10"
+    ],
+    "answer": "2/5",
+    "feedback": "Peluang = jumlah hasil sesuai / semua hasil yang sama mungkin.",
+    "difficulty": "Dasar",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-S02",
+    "module": "M07",
+    "kind": "sumatif",
+    "topic": "Komplemen",
+    "question": "P(A)=40%. P(bukan A)?",
+    "options": [
+      "60%",
+      "100%",
+      "0%",
+      "40%"
+    ],
+    "answer": "60%",
+    "feedback": "Komplemen = 100% − P(A).",
+    "difficulty": "Dasar",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-S03",
+    "module": "M07",
+    "kind": "sumatif",
+    "topic": "Permutasi",
+    "question": "Dari 6 orang dipilih ketua dan wakil, tanpa rangkap jabatan. Banyak susunan?",
+    "options": [
+      "6",
+      "30",
+      "15",
+      "36"
+    ],
+    "answer": "30",
+    "feedback": "Urutan jabatan penting: n(n−1).",
+    "difficulty": "Menengah",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-S04",
+    "module": "M07",
+    "kind": "sumatif",
+    "topic": "Kombinasi",
+    "question": "Dari 6 orang dipilih 2 anggota tanpa jabatan. Banyak tim?",
+    "options": [
+      "30",
+      "6",
+      "36",
+      "15"
+    ],
+    "answer": "15",
+    "feedback": "Urutan tidak penting: C(n,2)=n(n−1)/2.",
+    "difficulty": "Menengah",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M07-S05",
+    "module": "M07",
+    "kind": "sumatif",
+    "topic": "Independensi",
+    "question": "Koin adil dilempar 4 kali secara independen. Peluang semua gambar?",
+    "options": [
+      "1",
+      "0",
+      "1/2",
+      "1/16"
+    ],
+    "answer": "1/16",
+    "feedback": "Kalikan peluang masing-masing kejadian independen.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 7, hlm. 83–102; Bab 8, hlm. 103–106"
+  },
+  {
+    "id": "M08-S01",
+    "module": "M08",
+    "kind": "sumatif",
+    "topic": "Korelasi",
+    "question": "Korelasi Pearson r=0. Interpretasi paling tepat?",
+    "options": [
+      "Hubungan linear positif",
+      "Hubungan linear negatif",
+      "Tidak ada hubungan linear yang terdeteksi",
+      "Bukti hubungan sebab-akibat"
+    ],
+    "answer": "Tidak ada hubungan linear yang terdeteksi",
+    "feedback": "Tanda korelasi menunjukkan arah hubungan linear, bukan kausalitas.",
+    "difficulty": "Dasar",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-S02",
+    "module": "M08",
+    "kind": "sumatif",
+    "topic": "Regresi",
+    "question": "Jika ŷ=50+5x, prediksi untuk x=6 adalah ...",
+    "options": [
+      "85",
+      "80",
+      "50",
+      "30"
+    ],
+    "answer": "80",
+    "feedback": "Substitusikan x ke persamaan regresi.",
+    "difficulty": "Dasar",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-S03",
+    "module": "M08",
+    "kind": "sumatif",
+    "topic": "Residual",
+    "question": "Prediksi 80, nilai observasi 84. Residual (y−ŷ) adalah ...",
+    "options": [
+      "-4",
+      "80",
+      "4",
+      "84"
+    ],
+    "answer": "4",
+    "feedback": "Residual adalah nilai aktual dikurangi prediksi.",
+    "difficulty": "Menengah",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-S04",
+    "module": "M08",
+    "kind": "sumatif",
+    "topic": "Interpretasi data",
+    "question": "Rerata awal 62, rerata akhir 72. Berapa selisih rerata?",
+    "options": [
+      "72",
+      "20",
+      "5",
+      "10"
+    ],
+    "answer": "10",
+    "feedback": "Kurangi rerata akhir dengan rerata awal untuk selisih deskriptif.",
+    "difficulty": "Menengah",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  },
+  {
+    "id": "M08-S05",
+    "module": "M08",
+    "kind": "sumatif",
+    "topic": "Kesimpulan",
+    "question": "Korelasi jam belajar dan nilai positif. Kesimpulan terbaik?",
+    "options": [
+      "Kesimpulan kausal pasti berlaku untuk semua orang",
+      "Tidak perlu mempertimbangkan karakteristik sampel",
+      "Ada hubungan positif; kausalitas belum terbukti",
+      "Program terbukti menyebabkan seluruh perubahan"
+    ],
+    "answer": "Ada hubungan positif; kausalitas belum terbukti",
+    "feedback": "Pisahkan deskripsi dari inferensi dan kausalitas.",
+    "difficulty": "Lanjut",
+    "reference": "Bab 6, hlm. 71–81; Bab 14, hlm. 209–228; integrasi Bab 1–5"
+  }
+]
